@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Aniversário, Bianca!</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+background:#000;
+color:white;
+font-family:Arial, Helvetica, sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+overflow:hidden;
+}
+
+.container{
+max-width:700px;
+padding:40px;
+}
+
+h1{
+font-size:3em;
+color:#FFD700;
+margin-bottom:20px;
+}
+
+p{
+font-size:1.4em;
+line-height:1.6;
+}
+
+button{
+margin-top:40px;
+padding:18px 40px;
+font-size:22px;
+background:#FFD700;
+border:none;
+border-radius:40px;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+#presente{
+display:none;
+margin-top:40px;
+animation:aparece 2s;
+}
+
+.valor{
+font-size:70px;
+color:#FFD700;
+font-weight:bold;
+}
+
+@keyframes aparece{
+
+from{
+opacity:0;
+transform:scale(.5);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎉 Feliz Aniversário, Bianca! 🎉</h1>
+
+<p>
+
+Há 20 anos Deus nos deu um dos maiores presentes das nossas vidas.
+
+<br><br>
+
+Você cresceu, sonhou, venceu desafios e se tornou essa mulher maravilhosa.
+
+<br><br>
+
+Mas ainda falta abrir um último presente...
+
+</p>
+
+<button onclick="abrirPresente()">
+
+🎁 Abrir meu presente
+
+</button>
+
+<div id="presente">
+
+<h2>Parabéns!!</h2>
+
+<div class="valor">
+
+R$ 500,00
+
+</div>
+
+<p>
+
+Para comprar exatamente aquilo que fizer seu coração sorrir.
+
+<br><br>
+
+Com todo nosso amor,
+
+<br>
+
+❤️ Mamãe e Papai ❤️
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function abrirPresente(){
+
+document.getElementById("presente").style.display="block";
+
+}
+
+</script>
+
+</body>
+
+</html>
